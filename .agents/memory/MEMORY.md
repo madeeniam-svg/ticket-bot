@@ -1,0 +1,1 @@
+- [Discord Ticket Bot Architecture](ticket-bot-arch.md) — service/repo pattern, persistent views, background tasks, key integration points
